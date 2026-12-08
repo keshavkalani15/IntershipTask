@@ -15,9 +15,9 @@ npx wrangler d1 create road-monitor-db-prod
 In `wrangler.jsonc`, replace these two production values:
 
 - `env.production.d1_databases[0].database_id`: the UUID returned by the create command.
-- `env.production.vars.BETTER_AUTH_URL`: the final HTTPS origin, for example `https://road-highway-project-monitor.YOUR-SUBDOMAIN.workers.dev`, without a trailing slash. Find your workers.dev subdomain in your Cloudflare account. Use the actual hostname; the example value must be replaced.
+- `env.production.vars.BETTER_AUTH_URL`: the final HTTPS origin, for example `https://intershiptask.YOUR-SUBDOMAIN.workers.dev`, without a trailing slash. Find your workers.dev subdomain in your Cloudflare account. Use the actual hostname; the example value must be replaced.
 
-The database ID and application URL are public configuration and can be committed. Keep the production Worker name equal to the root name, `road-highway-project-monitor`, and use that same name in Cloudflare. If you rename the Worker, update both names and its URL.
+The database ID and application URL are public configuration and can be committed. Keep the production Worker name equal to the root name, `intershiptask`, and use that same name in Cloudflare. If you rename the Worker, update both names and its URL.
 
 ```powershell
 npm run check:production
@@ -70,7 +70,7 @@ In Cloudflare, create/import a **Worker** from the GitHub repository and select 
 
 | Setting | Value |
 | --- | --- |
-| Worker name | `road-highway-project-monitor` |
+| Worker name | `intershiptask` |
 | Root directory | Repository root (`/`) |
 | Build command | `npm run check:production && npm run typecheck && npm run build:production` |
 | Deploy command | `npx wrangler deploy --env production` |

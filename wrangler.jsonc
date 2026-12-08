@@ -1,6 +1,6 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "road-highway-project-monitor",
+  "name": "intershiptask",
   "main": "./src/server/index.ts",
   "compatibility_date": "2026-10-01",
   "compatibility_flags": [
@@ -29,10 +29,10 @@
   ],
   "env": {
     "production": {
-      "name": "road-highway-project-monitor",
+      "name": "intershiptask",
       "vars": {
         "APP_ENV": "production",
-        "BETTER_AUTH_URL": "https://road-highway-project-monitor.kalani15keshav.workers.dev"
+        "BETTER_AUTH_URL": "https://intershiptask.kalani15keshav.workers.dev"
       },
       "d1_databases": [
         {
