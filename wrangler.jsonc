@@ -32,7 +32,7 @@
       "name": "intershiptask",
       "vars": {
         "APP_ENV": "production",
-        "BETTER_AUTH_URL": "https://intershiptask.kalani15keshav.workers.dev"
+        "BETTER_AUTH_URL": "https://roadsetu.keshavkalani.xyz"
       },
       "d1_databases": [
         {
