@@ -1,0 +1,583 @@
+{
+  "reporting_date": "2026-12-08",
+  "previous_reporting_date": "2026-12-01",
+  "is_fictional": true,
+  "totals": {
+    "project_count": 40,
+    "state_count": 16,
+    "total_length_km": 1244.1,
+    "budget_cr": 26220.0,
+    "actual_spend_cr": 18124.09,
+    "forecast_final_cost_cr": 27536.28,
+    "planned_progress_pct": 73.13,
+    "actual_progress_pct": 65.64,
+    "completed_projects": 4,
+    "overdue_projects": 2,
+    "north_east_projects": 9,
+    "projects_over_actual_budget": 1
+  },
+  "health": {
+    "On Track": 20,
+    "To Watch": 10,
+    "At Risk": 10
+  },
+  "previous_health": {
+    "To Watch": 15,
+    "On Track": 18,
+    "At Risk": 7
+  },
+  "since_last_visit": {
+    "moved_to_at_risk": 3,
+    "improved_to_on_track": 2,
+    "projects_completed": 4
+  },
+  "top_attention": [
+    {
+      "project_id": "PRJ-027",
+      "project_name": "Prayagraj Rail Overbridge Renewal - Demo C",
+      "state_name": "Uttar Pradesh",
+      "health": "At Risk",
+      "attention_score": 290,
+      "health_reasons": "Safety hold; Critical blocker",
+      "recommended_action": "Obtain an independent safety clearance before installation resumes",
+      "action_owner": "North Delivery Office",
+      "action_due_date": "2026-12-08"
+    },
+    {
+      "project_id": "PRJ-031",
+      "project_name": "Jabalpur Rail Overbridge - Demo C",
+      "state_name": "Madhya Pradesh",
+      "health": "At Risk",
+      "attention_score": 160,
+      "health_reasons": "Target date passed; Progress more than 15 percentage points behind plan; Forecast cost up to 10% over budget; High severity issue",
+      "recommended_action": "Coordinate the railway work block and request a dated recovery plan",
+      "action_owner": "Central Delivery Office",
+      "action_due_date": "2026-12-09"
+    },
+    {
+      "project_id": "PRJ-003",
+      "project_name": "Jaipur-Ajmer Freight Link - Demo C",
+      "state_name": "Rajasthan",
+      "health": "At Risk",
+      "attention_score": 150,
+      "health_reasons": "Forecast cost exceeds budget by more than 10%; Progress more than 15 percentage points behind plan; Critical blocker",
+      "recommended_action": "Convene the state land-acquisition review and confirm the handover schedule",
+      "action_owner": "North Delivery Office",
+      "action_due_date": "2026-12-10"
+    },
+    {
+      "project_id": "PRJ-011",
+      "project_name": "Nagpur Logistics Connector - Demo C",
+      "state_name": "Maharashtra",
+      "health": "At Risk",
+      "attention_score": 150,
+      "health_reasons": "Actual spend exceeds approved budget; Forecast cost exceeds budget by more than 10%; High severity issue",
+      "recommended_action": "Review the variation register and agree a funding or scope decision",
+      "action_owner": "West Delivery Office",
+      "action_due_date": "2026-12-09"
+    },
+    {
+      "project_id": "PRJ-015",
+      "project_name": "Kandla Port Approach - Demo C",
+      "state_name": "Gujarat",
+      "health": "At Risk",
+      "attention_score": 125,
+      "health_reasons": "Target date passed; Progress 5 to 15 percentage points behind plan; Forecast cost up to 10% over budget; High severity issue",
+      "recommended_action": "Escalate utility relocation and agree a revised completion commitment",
+      "action_owner": "West Delivery Office",
+      "action_due_date": "2026-12-09"
+    }
+  ],
+  "module_tiles": {
+    "country_at_a_glance": {
+      "label": "Projects monitored",
+      "value": 40
+    },
+    "flagship_programs": {
+      "label": "Programs with at least one At Risk project",
+      "value": 8
+    },
+    "regional_view": {
+      "label": "States covered",
+      "value": 16
+    },
+    "projects": {
+      "label": "Projects At Risk",
+      "value": 10
+    },
+    "finance": {
+      "label": "Forecast final cost above budget",
+      "value": 1316.28,
+      "unit": "INR crore"
+    },
+    "meetings_and_directives": {
+      "label": "Overdue open directives",
+      "value": 2
+    }
+  },
+  "upcoming_meetings": 3,
+  "open_directives": 7,
+  "programs": [
+    {
+      "program_name": "Western Freight Corridors",
+      "project_count": 6,
+      "on_track": 3,
+      "to_watch": 1,
+      "at_risk": 2,
+      "planned_progress_pct": 76.08,
+      "actual_progress_pct": 68.21,
+      "budget_cr": 10045.0,
+      "actual_spend_cr": 7220.32,
+      "forecast_final_cost_cr": 10738.85,
+      "needs_attention_count": 3
+    },
+    {
+      "program_name": "Rail Overbridge Safety Works",
+      "project_count": 6,
+      "on_track": 2,
+      "to_watch": 2,
+      "at_risk": 2,
+      "planned_progress_pct": 73.43,
+      "actual_progress_pct": 66.22,
+      "budget_cr": 1452.0,
+      "actual_spend_cr": 942.77,
+      "forecast_final_cost_cr": 1489.44,
+      "needs_attention_count": 4
+    },
+    {
+      "program_name": "Strategic Border Road Links",
+      "project_count": 4,
+      "on_track": 2,
+      "to_watch": 1,
+      "at_risk": 1,
+      "planned_progress_pct": 73.0,
+      "actual_progress_pct": 65.34,
+      "budget_cr": 4560.0,
+      "actual_spend_cr": 2961.12,
+      "forecast_final_cost_cr": 4797.0,
+      "needs_attention_count": 2
+    },
+    {
+      "program_name": "Green Corridor Improvements",
+      "project_count": 5,
+      "on_track": 3,
+      "to_watch": 1,
+      "at_risk": 1,
+      "planned_progress_pct": 65.25,
+      "actual_progress_pct": 60.61,
+      "budget_cr": 2150.0,
+      "actual_spend_cr": 1275.16,
+      "forecast_final_cost_cr": 2218.78,
+      "needs_attention_count": 2
+    },
+    {
+      "program_name": "Port and Industrial Access Roads",
+      "project_count": 3,
+      "on_track": 1,
+      "to_watch": 1,
+      "at_risk": 1,
+      "planned_progress_pct": 93.0,
+      "actual_progress_pct": 84.27,
+      "budget_cr": 2025.0,
+      "actual_spend_cr": 1690.33,
+      "forecast_final_cost_cr": 2106.0,
+      "needs_attention_count": 2
+    },
+    {
+      "program_name": "Climate-resilient Road Upgrades",
+      "project_count": 3,
+      "on_track": 1,
+      "to_watch": 1,
+      "at_risk": 1,
+      "planned_progress_pct": 78.59,
+      "actual_progress_pct": 65.6,
+      "budget_cr": 1654.0,
+      "actual_spend_cr": 1127.05,
+      "forecast_final_cost_cr": 1826.18,
+      "needs_attention_count": 2
+    },
+    {
+      "program_name": "Rural All-weather Connections",
+      "project_count": 5,
+      "on_track": 3,
+      "to_watch": 1,
+      "at_risk": 1,
+      "planned_progress_pct": 71.84,
+      "actual_progress_pct": 63.86,
+      "budget_cr": 611.0,
+      "actual_spend_cr": 393.02,
+      "forecast_final_cost_cr": 621.54,
+      "needs_attention_count": 2
+    },
+    {
+      "program_name": "North-East Rural Access",
+      "project_count": 3,
+      "on_track": 1,
+      "to_watch": 1,
+      "at_risk": 1,
+      "planned_progress_pct": 60.92,
+      "actual_progress_pct": 52.77,
+      "budget_cr": 479.0,
+      "actual_spend_cr": 267.47,
+      "forecast_final_cost_cr": 500.13,
+      "needs_attention_count": 2
+    },
+    {
+      "program_name": "Multimodal Logistics Connectors",
+      "project_count": 3,
+      "on_track": 2,
+      "to_watch": 1,
+      "at_risk": 0,
+      "planned_progress_pct": 73.64,
+      "actual_progress_pct": 68.9,
+      "budget_cr": 2680.0,
+      "actual_spend_cr": 1746.5,
+      "forecast_final_cost_cr": 2686.8,
+      "needs_attention_count": 1
+    },
+    {
+      "program_name": "Highway Bridge Replacement",
+      "project_count": 2,
+      "on_track": 2,
+      "to_watch": 0,
+      "at_risk": 0,
+      "planned_progress_pct": 94.56,
+      "actual_progress_pct": 93.92,
+      "budget_cr": 564.0,
+      "actual_spend_cr": 500.35,
+      "forecast_final_cost_cr": 551.56,
+      "needs_attention_count": 0
+    }
+  ],
+  "schemes": [
+    {
+      "scheme_name": "Bharatmala",
+      "project_count": 10,
+      "on_track": 5,
+      "to_watch": 2,
+      "at_risk": 3,
+      "planned_progress_pct": 75.04,
+      "actual_progress_pct": 67.23,
+      "budget_cr": 14605.0,
+      "actual_spend_cr": 10181.44,
+      "forecast_final_cost_cr": 15535.85,
+      "needs_attention_count": 5
+    },
+    {
+      "scheme_name": "Green Highways",
+      "project_count": 8,
+      "on_track": 4,
+      "to_watch": 2,
+      "at_risk": 2,
+      "planned_progress_pct": 69.43,
+      "actual_progress_pct": 62.18,
+      "budget_cr": 3804.0,
+      "actual_spend_cr": 2402.21,
+      "forecast_final_cost_cr": 4044.96,
+      "needs_attention_count": 4
+    },
+    {
+      "scheme_name": "Setu Bharatam",
+      "project_count": 8,
+      "on_track": 4,
+      "to_watch": 2,
+      "at_risk": 2,
+      "planned_progress_pct": 81.85,
+      "actual_progress_pct": 77.25,
+      "budget_cr": 2016.0,
+      "actual_spend_cr": 1443.12,
+      "forecast_final_cost_cr": 2041.0,
+      "needs_attention_count": 4
+    },
+    {
+      "scheme_name": "PMGSY",
+      "project_count": 8,
+      "on_track": 4,
+      "to_watch": 2,
+      "at_risk": 2,
+      "planned_progress_pct": 68.27,
+      "actual_progress_pct": 60.24,
+      "budget_cr": 1090.0,
+      "actual_spend_cr": 660.49,
+      "forecast_final_cost_cr": 1121.67,
+      "needs_attention_count": 4
+    },
+    {
+      "scheme_name": "PM GatiShakti",
+      "project_count": 6,
+      "on_track": 3,
+      "to_watch": 2,
+      "at_risk": 1,
+      "planned_progress_pct": 82.51,
+      "actual_progress_pct": 75.94,
+      "budget_cr": 4705.0,
+      "actual_spend_cr": 3436.83,
+      "forecast_final_cost_cr": 4792.8,
+      "needs_attention_count": 3
+    }
+  ],
+  "states": [
+    {
+      "state_name": "Gujarat",
+      "project_count": 3,
+      "on_track": 1,
+      "to_watch": 1,
+      "at_risk": 1,
+      "planned_progress_pct": 70.62,
+      "actual_progress_pct": 63.87,
+      "budget_cr": 3781.0,
+      "actual_spend_cr": 2394.7,
+      "forecast_final_cost_cr": 3843.28,
+      "needs_attention_count": 2
+    },
+    {
+      "state_name": "Maharashtra",
+      "project_count": 3,
+      "on_track": 1,
+      "to_watch": 1,
+      "at_risk": 1,
+      "planned_progress_pct": 73.95,
+      "actual_progress_pct": 69.97,
+      "budget_cr": 3716.0,
+      "actual_spend_cr": 2751.86,
+      "forecast_final_cost_cr": 3962.04,
+      "needs_attention_count": 2
+    },
+    {
+      "state_name": "Rajasthan",
+      "project_count": 3,
+      "on_track": 2,
+      "to_watch": 0,
+      "at_risk": 1,
+      "planned_progress_pct": 77.57,
+      "actual_progress_pct": 62.97,
+      "budget_cr": 3252.0,
+      "actual_spend_cr": 2318.24,
+      "forecast_final_cost_cr": 3752.28,
+      "needs_attention_count": 1
+    },
+    {
+      "state_name": "Arunachal Pradesh",
+      "project_count": 2,
+      "on_track": 0,
+      "to_watch": 1,
+      "at_risk": 1,
+      "planned_progress_pct": 68.73,
+      "actual_progress_pct": 52.0,
+      "budget_cr": 2520.0,
+      "actual_spend_cr": 1602.97,
+      "forecast_final_cost_cr": 2709.0,
+      "needs_attention_count": 2
+    },
+    {
+      "state_name": "Odisha",
+      "project_count": 3,
+      "on_track": 2,
+      "to_watch": 0,
+      "at_risk": 1,
+      "planned_progress_pct": 76.68,
+      "actual_progress_pct": 73.58,
+      "budget_cr": 1520.0,
+      "actual_spend_cr": 1056.41,
+      "forecast_final_cost_cr": 1580.04,
+      "needs_attention_count": 1
+    },
+    {
+      "state_name": "Uttar Pradesh",
+      "project_count": 2,
+      "on_track": 0,
+      "to_watch": 1,
+      "at_risk": 1,
+      "planned_progress_pct": 83.47,
+      "actual_progress_pct": 74.58,
+      "budget_cr": 1290.0,
+      "actual_spend_cr": 916.25,
+      "forecast_final_cost_cr": 1315.2,
+      "needs_attention_count": 2
+    },
+    {
+      "state_name": "Madhya Pradesh",
+      "project_count": 4,
+      "on_track": 3,
+      "to_watch": 0,
+      "at_risk": 1,
+      "planned_progress_pct": 79.38,
+      "actual_progress_pct": 77.58,
+      "budget_cr": 1090.0,
+      "actual_spend_cr": 1001.01,
+      "forecast_final_cost_cr": 1079.14,
+      "needs_attention_count": 1
+    },
+    {
+      "state_name": "Assam",
+      "project_count": 2,
+      "on_track": 1,
+      "to_watch": 0,
+      "at_risk": 1,
+      "planned_progress_pct": 76.58,
+      "actual_progress_pct": 64.27,
+      "budget_cr": 868.0,
+      "actual_spend_cr": 620.5,
+      "forecast_final_cost_cr": 1028.6,
+      "needs_attention_count": 1
+    },
+    {
+      "state_name": "Bihar",
+      "project_count": 3,
+      "on_track": 0,
+      "to_watch": 2,
+      "at_risk": 1,
+      "planned_progress_pct": 67.27,
+      "actual_progress_pct": 50.76,
+      "budget_cr": 447.0,
+      "actual_spend_cr": 282.51,
+      "forecast_final_cost_cr": 480.24,
+      "needs_attention_count": 3
+    },
+    {
+      "state_name": "Manipur",
+      "project_count": 1,
+      "on_track": 0,
+      "to_watch": 0,
+      "at_risk": 1,
+      "planned_progress_pct": 65.0,
+      "actual_progress_pct": 49.0,
+      "budget_cr": 168.0,
+      "actual_spend_cr": 104.16,
+      "forecast_final_cost_cr": 184.8,
+      "needs_attention_count": 1
+    },
+    {
+      "state_name": "Punjab",
+      "project_count": 2,
+      "on_track": 2,
+      "to_watch": 0,
+      "at_risk": 0,
+      "planned_progress_pct": 92.84,
+      "actual_progress_pct": 91.74,
+      "budget_cr": 1845.0,
+      "actual_spend_cr": 1659.69,
+      "forecast_final_cost_cr": 1804.85,
+      "needs_attention_count": 0
+    },
+    {
+      "state_name": "Tamil Nadu",
+      "project_count": 3,
+      "on_track": 2,
+      "to_watch": 1,
+      "at_risk": 0,
+      "planned_progress_pct": 77.98,
+      "actual_progress_pct": 71.8,
+      "budget_cr": 1754.0,
+      "actual_spend_cr": 1189.81,
+      "forecast_final_cost_cr": 1761.66,
+      "needs_attention_count": 1
+    },
+    {
+      "state_name": "Karnataka",
+      "project_count": 3,
+      "on_track": 3,
+      "to_watch": 0,
+      "at_risk": 0,
+      "planned_progress_pct": 56.89,
+      "actual_progress_pct": 53.94,
+      "budget_cr": 1496.0,
+      "actual_spend_cr": 855.7,
+      "forecast_final_cost_cr": 1481.04,
+      "needs_attention_count": 0
+    },
+    {
+      "state_name": "Himachal Pradesh",
+      "project_count": 2,
+      "on_track": 0,
+      "to_watch": 2,
+      "at_risk": 0,
+      "planned_progress_pct": 57.66,
+      "actual_progress_pct": 49.66,
+      "budget_cr": 1304.0,
+      "actual_spend_cr": 622.2,
+      "forecast_final_cost_cr": 1395.12,
+      "needs_attention_count": 2
+    },
+    {
+      "state_name": "Meghalaya",
+      "project_count": 2,
+      "on_track": 1,
+      "to_watch": 1,
+      "at_risk": 0,
+      "planned_progress_pct": 60.35,
+      "actual_progress_pct": 56.55,
+      "budget_cr": 756.0,
+      "actual_spend_cr": 406.45,
+      "forecast_final_cost_cr": 755.88,
+      "needs_attention_count": 1
+    },
+    {
+      "state_name": "Tripura",
+      "project_count": 2,
+      "on_track": 2,
+      "to_watch": 0,
+      "at_risk": 0,
+      "planned_progress_pct": 77.04,
+      "actual_progress_pct": 76.02,
+      "budget_cr": 413.0,
+      "actual_spend_cr": 341.63,
+      "forecast_final_cost_cr": 403.11,
+      "needs_attention_count": 0
+    }
+  ],
+  "categories": [
+    {
+      "category": "Other",
+      "project_count": 24,
+      "on_track": 12,
+      "to_watch": 6,
+      "at_risk": 6,
+      "planned_progress_pct": 70.48,
+      "actual_progress_pct": 63.87,
+      "budget_cr": 7281.0,
+      "actual_spend_cr": 5069.1,
+      "forecast_final_cost_cr": 7487.45,
+      "needs_attention_count": 12
+    },
+    {
+      "category": "National Corridor",
+      "project_count": 9,
+      "on_track": 5,
+      "to_watch": 2,
+      "at_risk": 2,
+      "planned_progress_pct": 75.6,
+      "actual_progress_pct": 68.34,
+      "budget_cr": 12725.0,
+      "actual_spend_cr": 8966.82,
+      "forecast_final_cost_cr": 13425.65,
+      "needs_attention_count": 4
+    },
+    {
+      "category": "Border",
+      "project_count": 4,
+      "on_track": 2,
+      "to_watch": 1,
+      "at_risk": 1,
+      "planned_progress_pct": 73.0,
+      "actual_progress_pct": 65.34,
+      "budget_cr": 4560.0,
+      "actual_spend_cr": 2961.12,
+      "forecast_final_cost_cr": 4797.0,
+      "needs_attention_count": 2
+    },
+    {
+      "category": "World Bank",
+      "project_count": 3,
+      "on_track": 1,
+      "to_watch": 1,
+      "at_risk": 1,
+      "planned_progress_pct": 78.59,
+      "actual_progress_pct": 65.6,
+      "budget_cr": 1654.0,
+      "actual_spend_cr": 1127.05,
+      "forecast_final_cost_cr": 1826.18,
+      "needs_attention_count": 2
+    }
+  ]
+}

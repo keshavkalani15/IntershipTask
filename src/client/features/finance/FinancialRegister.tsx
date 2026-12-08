@@ -1,0 +1,16 @@
+import { useState } from 'react';
+import type { ProjectBrief } from '../../../shared/contracts/dashboard';
+import { crore, number } from '../../lib/formatters';
+import { EmptyResults, Pagination, ProjectName, SearchField, SectionCard } from '../portfolio/PortfolioUi';
+import styles from '../portfolio/Portfolio.module.css';
+
+export function FinancialRegister({ projects }: { projects: ProjectBrief[] }) {
+  const [query, setQuery] = useState(''), [mode, setMode] = useState('All'), [page, setPage] = useState(1);
+  const filtered = projects.filter(project => (mode === 'All' || (mode === 'Actual overspend' ? project.spendCr > project.budgetCr : project.forecastCr > project.budgetCr)) && `${project.name} ${project.id} ${project.state}`.toLowerCase().includes(query.trim().toLowerCase())).sort((a, b) => mode === 'Actual overspend' ? (b.spendCr - b.budgetCr) - (a.spendCr - a.budgetCr) : (b.forecastCr - b.budgetCr) - (a.forecastCr - a.budgetCr));
+  const size = 8, current = Math.min(page, Math.max(1, Math.ceil(filtered.length / size)));
+  const reset = () => { setQuery(''); setMode('All'); setPage(1); };
+  return <SectionCard title="Financial register" subtitle="Approved, spent and forecast — three different measures, side by side."><div className={styles.toolbar}><div className={styles.segment} aria-label="Financial exposure filter">{['All', 'Forecast increase', 'Actual overspend'].map(value => <button key={value} aria-pressed={mode === value} onClick={() => { setMode(value); setPage(1); }}>{value}</button>)}</div><SearchField label="Search financial projects" value={query} onChange={value => { setQuery(value); setPage(1); }} placeholder="Find a project…" /></div>
+    {filtered.length ? <div className={styles.tableScroll} tabIndex={0} aria-label="Financial register table"><table className={styles.table}><caption className="sr-only">Financial register; all amounts are in Indian rupees crore</caption><thead><tr><th scope="col">Project</th><th scope="col">Approved budget</th><th scope="col">Actual spend</th><th scope="col">Forecast final cost</th><th scope="col">Forecast variance</th><th scope="col">Spend position</th></tr></thead><tbody>{filtered.slice((current - 1) * size, current * size).map(project => { const variance = Math.round((project.forecastCr - project.budgetCr) * 100) / 100; return <tr key={project.id}><th scope="row"><ProjectName project={project} /></th><td>{crore(project.budgetCr)}</td><td><strong>{crore(project.spendCr)}</strong></td><td>{crore(project.forecastCr)}</td><td><strong className={variance > 0 ? styles.goldText : styles.greenText}>{variance > 0 ? '+' : variance < 0 ? '−' : ''}{crore(Math.abs(variance))}</strong><small>{project.budgetCr ? `${number(Math.abs(variance / project.budgetCr * 100))}% ${variance >= 0 ? 'above' : 'below'} budget` : 'No approved budget'}</small></td><td><span className={styles.statusBadge} data-tone={project.spendCr > project.budgetCr ? 'risk' : 'green'}>{project.spendCr > project.budgetCr ? 'Over approved budget' : 'Within approved budget'}</span></td></tr>; })}</tbody></table></div> : <EmptyResults onReset={reset} />}
+    <Pagination page={current} count={filtered.length} size={size} onPage={setPage} />
+  </SectionCard>;
+}

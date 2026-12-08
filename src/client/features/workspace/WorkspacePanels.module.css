@@ -1,0 +1,26 @@
+.view {
+  position:relative;
+  height:100%;
+  overflow:auto;
+  padding:26px 28px 40px;
+  scrollbar-width:thin;
+  scrollbar-color:#cad5e0 transparent;
+}
+
+.view[hidden] {
+  display:none;
+}
+
+.conversation {
+  overflow:hidden;
+  padding:0;
+}
+
+@media(max-width:600px) {
+  .view {
+    padding:22px 18px;
+  }
+  .conversation {
+    padding:0;
+  }
+}

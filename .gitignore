@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.vite/
+
+# Cloudflare Wrangler local state & secrets
+.wrangler/
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log
+
+# Generated verification output and private database exports
+coverage/
+docs/screenshots/
+*.tsbuildinfo
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+production-bootstrap.sql
+
+# Local agent/editor state
+.codex/
+.agents/
+.vscode/
+.idea/
+tmp/

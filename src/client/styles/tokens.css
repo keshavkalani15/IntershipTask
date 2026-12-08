@@ -1,0 +1,81 @@
+:root {
+  /* Color Palette — Contemporary Indian Infrastructure Portal */
+  --color-navy-950: #0b1c33;
+  --color-navy-900: #102645;
+  --color-navy-800: #19355c;
+  --color-navy-700: #264875;
+  --color-navy-100: #e7edf5;
+  --color-navy-50: #f3f6fa;
+
+  --color-saffron-600: #c26a19;
+  --color-saffron-500: #d97b24;
+  --color-saffron-100: #fbefe3;
+
+  --color-bg-page: #f7f7f5;
+  --color-bg-surface: #ffffff;
+  --color-bg-subtle: #f1f2ef;
+
+  --color-text-primary: #102645;
+  --color-text-secondary: #435266;
+  --color-text-muted: #627084;
+  --color-text-on-navy: #f7f8fa;
+  --color-text-on-navy-muted: #c6d2e3;
+
+  --color-border-subtle: #dde2e8;
+  --color-border-strong: #b8c2cf;
+
+  --color-error-text: #9f2424;
+  --color-error-bg: #fdf2f2;
+  --color-error-border: #eabcbc;
+
+  --color-warning-text: #7c460c;
+  --color-warning-bg: #fef7ec;
+  --color-warning-border: #edd3a6;
+  --color-risk: #a34032;
+  --color-risk-bg: #fff0ec;
+  --color-watch: #91601e;
+  --color-watch-bg: #fcf3df;
+  --color-healthy: #2d6e5d;
+  --color-healthy-bg: #eaf4ee;
+
+  /* Typography */
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.75rem;
+  --text-3xl: 2.25rem;
+
+  --leading-tight: 1.2;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.6;
+
+  /* Spacing Scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  /* Radii & Shadows */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-pill: 9999px;
+
+  --shadow-subtle: 0 1px 2px rgba(16, 38, 69, 0.05);
+  --shadow-card: 0 2px 8px rgba(16, 38, 69, 0.06);
+
+  /* Focus Ring */
+  --focus-ring-color: #d97b24;
+  --focus-ring-offset: 2px;
+}

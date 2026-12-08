@@ -1,0 +1,50 @@
+{
+  "name": "road-highway-project-monitor",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "build:production": "node scripts/build-production.mjs",
+    "preview": "npm run build && wrangler dev",
+    "typecheck": "tsc -b",
+    "db:generate-auth": "npx auth@^1.7.30 generate --config src/server/modules/auth/auth.cli.ts --output src/server/db/auth-schema.ts --yes",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate:local": "wrangler d1 migrations apply road-monitor-db-local --local",
+    "db:migrate:remote": "wrangler d1 migrations apply road-monitor-db-prod --remote --env production",
+    "seed:local": "tsx scripts/seed.ts",
+    "seed:projects:local": "tsx scripts/seed-projects.ts",
+    "test": "vitest run",
+    "verify:browser": "node scripts/verify-browser.mjs",
+    "cf-typegen": "wrangler types",
+    "seed:assignments:local": "tsx scripts/seed-assignments.ts",
+    "check:production": "node scripts/check-production.mjs",
+    "seed:export:production": "tsx scripts/export-production-seed.ts",
+    "deploy:production": "npm run check:production && npm run build:production && wrangler deploy --env production"
+  },
+  "dependencies": {
+    "better-auth": "^1.7.30",
+    "drizzle-orm": "^0.45.4",
+    "hono": "^4.13.23",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router": "^7.18.7"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.72.1",
+    "@types/node": "^22.20.7",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "drizzle-kit": "^0.31.11",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.171.1"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  }
+}
