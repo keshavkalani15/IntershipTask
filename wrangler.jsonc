@@ -3,14 +3,18 @@
   "name": "road-highway-project-monitor",
   "main": "./src/server/index.ts",
   "compatibility_date": "2026-10-01",
-  "compatibility_flags": ["nodejs_compat"],
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
   "observability": {
     "enabled": true
   },
   "assets": {
     "binding": "ASSETS",
     "not_found_handling": "single-page-application",
-    "run_worker_first": ["/api/*"]
+    "run_worker_first": [
+      "/api/*"
+    ]
   },
   "vars": {
     "APP_ENV": "development"
@@ -28,13 +32,13 @@
       "name": "road-highway-project-monitor",
       "vars": {
         "APP_ENV": "production",
-        "BETTER_AUTH_URL": "https://road-highway-project-monitor.example.workers.dev"
+        "BETTER_AUTH_URL": "https://road-highway-project-monitor.kalani15keshav.workers.dev"
       },
       "d1_databases": [
         {
           "binding": "DB",
           "database_name": "road-monitor-db-prod",
-          "database_id": "REPLACE_WITH_PRODUCTION_D1_DATABASE_ID",
+          "database_id": "32d6a04c-70a3-4da1-91af-61deef10194a",
           "migrations_dir": "migrations"
         }
       ]
