@@ -1,0 +1,4 @@
+.demo { margin-top: 24px; padding-top: 20px; border-top: 1px solid #e2e8f0; }
+.demo > p { margin: 0 0 12px; color: #64748b; font-size: 13px; text-align: center; }
+.buttons { display: grid; gap: 10px; }
+.demo [role='alert'] { margin-top: 12px; }

@@ -39,6 +39,12 @@ The production configuration deliberately contains placeholders for your D1 data
 
 ## Verify
 
+Temporary interview shortcuts on the login page sign into the two public demo accounts.
+They use the normal password checks, rate limiting and role permissions. Set
+`DEMO_LOGIN_ENABLED` to `"false"` in both Wrangler environments to hide and disable
+them after the review. The demo account mapping is kept in
+`src/server/modules/auth/demo-login.ts`; it is not included in the frontend bundle.
+
 ```powershell
 npm run typecheck
 npm test

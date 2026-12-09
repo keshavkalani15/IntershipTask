@@ -1,9 +1,11 @@
 import { Hono } from "hono";
 import type { SessionInfo } from "../../../shared/types";
 import { requireAuth, type AppContextEnv } from "../../middleware/require-auth";
+import { createDemoLoginRoutes } from './demo-login';
 
 export function createAuthRoutes() {
   const routes = new Hono<AppContextEnv>();
+  routes.route('/', createDemoLoginRoutes());
 
   // Explicitly block any public registration attempts at the router boundary.
   routes.all("/auth/sign-up", (c) => {

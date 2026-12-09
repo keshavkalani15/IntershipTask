@@ -2,6 +2,7 @@ import { HighwayCorridorIllustration } from "../../../components/branding/Highwa
 import { RoadEmblem } from "../../../components/branding/RoadEmblem";
 import { BRANDING } from "../../../config/branding";
 import { LoginForm } from "../components/LoginForm";
+import { DemoLoginButtons } from '../components/DemoLoginButtons';
 
 export function LoginPage() {
   return (
@@ -35,6 +36,7 @@ export function LoginPage() {
           </header>
 
           <LoginForm />
+          <DemoLoginButtons />
 
           <p className="login-access-note">{BRANDING.accessNote}</p>
         </div>

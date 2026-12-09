@@ -2,6 +2,7 @@ export interface AppEnv extends Omit<Env, "BETTER_AUTH_URL" | "APP_ENV"> {
   BETTER_AUTH_SECRET: string;
   BETTER_AUTH_URL: string;
   APP_ENV?: string;
+  DEMO_LOGIN_ENABLED?: string;
 }
 
 export interface ValidatedEnv {

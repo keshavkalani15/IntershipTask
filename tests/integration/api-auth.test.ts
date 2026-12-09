@@ -7,6 +7,7 @@ import type { AppEnv } from "../../src/server/config/env";
 import { createDb } from "../../src/server/db";
 import { createAuth } from "../../src/server/modules/auth/auth";
 import { validateEnv } from "../../src/server/config/env";
+import { DEMO_ACCOUNTS } from '../../src/server/modules/auth/demo-login';
 
 const TEST_PERSIST_DIR = path.resolve(process.cwd(), ".wrangler", "test-d1-state");
 const TEST_SECRET = "test-only-random-secret-key-at-least-32-chars";
@@ -117,6 +118,37 @@ async function workerFetch(
 }
 
 describe("Authentication, RBAC, and Security Integration", () => {
+  it('limits temporary demo access to enabled, same-origin requests with a supported role', async () => {
+    const request = (body: unknown, origin = TEST_BASE_URL, enabled = 'true') => workerFetch('/api/auth/demo', {
+      method: 'POST', headers: { 'Content-Type': 'application/json', Origin: origin }, body: JSON.stringify(body),
+    }, { DEMO_LOGIN_ENABLED: enabled });
+    expect((await workerFetch('/api/auth/demo', {}, { DEMO_LOGIN_ENABLED: 'false' })).status).toBe(200);
+    expect(await (await workerFetch('/api/auth/demo', {}, { DEMO_LOGIN_ENABLED: 'false' })).json()).toEqual({ enabled: false });
+    expect((await request({ role: 'secretary' }, TEST_BASE_URL, 'false')).status).toBe(404);
+    expect((await request({ role: 'secretary' }, 'https://other.example.test')).status).toBe(403);
+    expect((await request({ role: 'admin' })).status).toBe(400);
+    expect((await request(null)).status).toBe(400);
+  });
+
+  it('signs in both demo roles through normal auth and returns working sessions with role boundaries', async () => {
+    const context = await createAuth(validateEnv(workerEnv)).$context;
+    for (const role of ['secretary', 'project_manager'] as const) {
+      const credentials = DEMO_ACCOUNTS[role];
+      const user = await context.internalAdapter.createUser({ name: `Demo ${role}`, email: credentials.email, emailVerified: true, role }, { method: 'admin' });
+      await context.internalAdapter.linkAccount({ userId: user.id, accountId: user.id, providerId: 'credential', password: await context.password.hash(credentials.password) });
+      const response = await workerFetch('/api/auth/demo', {
+        method: 'POST', headers: { 'Content-Type': 'application/json', 'cf-connecting-ip': '203.0.113.99' }, body: JSON.stringify({ role }),
+      }, { DEMO_LOGIN_ENABLED: 'true' });
+      expect(response.status).toBe(200);
+      const cookie = extractSessionCookie(response);
+      const session = await workerFetch('/api/me', { headers: { Cookie: cookie } });
+      expect(session.status).toBe(200);
+      expect((await session.json() as { user: { role: string } }).user.role).toBe(role);
+      const other = role === 'secretary' ? 'project-manager' : 'secretary';
+      expect((await workerFetch(`/api/${other}/status`, { headers: { Cookie: cookie } })).status).toBe(403);
+    }
+  });
+
   beforeAll(async () => {
     fs.rmSync(TEST_PERSIST_DIR, { recursive: true, force: true });
     process.env.XDG_CONFIG_HOME ??= path.resolve(process.cwd(), ".wrangler", "xdg");
